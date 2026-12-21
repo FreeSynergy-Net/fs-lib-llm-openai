@@ -6,3 +6,4 @@ This repo is the adapter for the OpenAI API (API path), behind the shared LLM co
 
 Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. OpenAI-compatible adapter · Covers OpenAI and compatible local servers (llama.cpp, Qwen, vLLM)
+- [ ] 21.12. The repo has no CI workflow · pushes and branches run no check at all; add the shared check and Windows jobs before the first code lands
